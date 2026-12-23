@@ -1,0 +1,39 @@
+# Gradle / Kotlin
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+.kotlin/
+kotlin-js-store/
+*.class
+*.log
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Android
+*.apk
+*.aab
+*.keystore
+!debug.keystore
+
+# iOS / Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+*.xcworkspace/xcuserdata/
+iosApp/Pods/
+*.xcframework
+*.framework/
+xcode-frameworks/
+
+# OS
+.DS_Store
+Thumbs.db
